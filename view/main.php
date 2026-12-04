@@ -2,7 +2,7 @@
     <div class="row align-items-center g-4">
         <div class="col-lg-7">
             <span class="badge bg-warning text-dark rounded-pill px-3 py-2 mb-3 fw-semibold">
-                Evidencia de Producto &bull; Unidad 4: Publicaciones de Aplicaciones Web
+                Evidencia de Producto - Unidad 4: Publicaciones de Aplicaciones Web
             </span>
             <h1 class="display-5 fw-bold mb-3">MishiHogar: Refugio y Adopción Felina</h1>
             <p class="lead mb-4 opacity-90">
@@ -122,8 +122,8 @@
                     </li>
                     <li class="list-group-item px-0">
                         <strong class="text-mishi">Repositorio Público en GitHub:</strong>
-                        <a href="https://github.com/fabiansayid1/mishihogar.git" target="_blank" rel="noopener" class="fw-semibold text-decoration-none">
-                            github.com/fabiansayid1/mishihogar
+                        <a href="https://github.com/fabiansayid1/mishihogar_EpU4.git" target="_blank" rel="noopener" class="fw-semibold text-decoration-none">
+                            MishiHogar_EPU4
                         </a>
                     </li>
                 </ul>
