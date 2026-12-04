@@ -1,0 +1,57 @@
+[2026-12-03 00:00:00] [INFO] [Usuario: sistema] Bitácora inicializada para despliegue U4.
+[2026-12-04 00:39:23] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 00:39:25] [INFO] [Usuario: invitado] Acceso a ruta: donate_info
+[2026-12-04 00:39:32] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 00:39:36] [INFO] [Usuario: invitado] Acceso a ruta: catalog
+[2026-12-04 00:41:42] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 00:42:11] [INFO] [Usuario: invitado] Acceso a ruta: about
+[2026-12-04 00:42:12] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 00:42:13] [INFO] [Usuario: invitado] Acceso a ruta: login
+[2026-12-04 00:42:19] [INFO] [Usuario: invitado] Acceso a ruta: authenticate
+[2026-12-04 00:42:19] [INFO] [Usuario: fabiansayid1@gmail.com] Inicio de sesión exitoso.
+[2026-12-04 00:42:19] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: cats
+[2026-12-04 00:42:36] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: catalog
+[2026-12-04 00:42:37] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: home
+[2026-12-04 00:42:38] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: catalog
+[2026-12-04 00:42:39] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: about
+[2026-12-04 00:42:40] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: adopt_info
+[2026-12-04 00:42:41] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: donate_info
+[2026-12-04 00:42:42] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: home
+[2026-12-04 00:42:45] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: users
+[2026-12-04 00:42:48] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: donations
+[2026-12-04 00:42:51] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: adoptions
+[2026-12-04 00:42:54] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: adopters
+[2026-12-04 00:42:59] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: cats
+[2026-12-04 00:45:17] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: cats
+[2026-12-04 00:45:21] [INFO] [Usuario: fabiansayid1@gmail.com] Acceso a ruta: logout
+[2026-12-04 00:45:21] [INFO] [Usuario: fabiansayid1@gmail.com] Cierre de sesión.
+[2026-12-04 00:45:21] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 00:45:39] [INFO] [Usuario: invitado] Acceso a ruta: register
+[2026-12-04 00:46:56] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 00:46:58] [INFO] [Usuario: invitado] Acceso a ruta: catalog
+[2026-12-04 00:46:59] [INFO] [Usuario: invitado] Acceso a ruta: about
+[2026-12-04 00:47:00] [INFO] [Usuario: invitado] Acceso a ruta: adopt_info
+[2026-12-04 00:47:01] [INFO] [Usuario: invitado] Acceso a ruta: donate_info
+[2026-12-04 00:47:02] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 00:47:46] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 00:47:50] [INFO] [Usuario: invitado] Acceso a ruta: login
+[2026-12-04 00:47:52] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 03:48:04] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 03:48:08] [INFO] [Usuario: invitado] Acceso a ruta: login
+[2026-12-04 03:48:29] [ERROR] [Usuario: invitado] Error de conexión a BD: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[2026-12-04 03:48:29] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 03:48:29] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 03:48:29] [INFO] [Usuario: invitado] Acceso a ruta: catalog
+[2026-12-04 03:48:50] [ERROR] [Usuario: invitado] Error de conexión a BD: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[2026-12-04 03:48:50] [INFO] [Usuario: invitado] Acceso a ruta: login
+[2026-12-04 03:49:08] [ERROR] [Usuario: invitado] Error de conexión a BD: SQLSTATE[HY000] [2002] An established connection was aborted by the software in your host machine
+[2026-12-04 03:49:08] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 03:49:13] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 03:49:24] [INFO] [Usuario: invitado] Acceso a ruta: login
+[2026-12-04 03:49:46] [ERROR] [Usuario: invitado] Error de conexión a BD: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[2026-12-04 03:50:33] [INFO] [Usuario: invitado] Acceso a ruta: login
+[2026-12-04 03:50:45] [INFO] [Usuario: invitado] Acceso a ruta: login
+[2026-12-04 03:51:06] [ERROR] [Usuario: invitado] Error de conexión a BD: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[2026-12-04 03:51:06] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 03:51:18] [INFO] [Usuario: invitado] Acceso a ruta: home
+[2026-12-04 03:51:20] [INFO] [Usuario: invitado] Acceso a ruta: login

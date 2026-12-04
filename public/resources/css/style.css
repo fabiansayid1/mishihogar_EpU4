@@ -1,0 +1,73 @@
+:root {
+    --mishi-primary: #5c3d2e;
+    --mishi-secondary: #b85c38;
+    --mishi-bg: #f8f5f2;
+    --mishi-soft: #f3ebe4;
+}
+
+body {
+    background-color: var(--mishi-bg);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.bg-mishi {
+    background-color: var(--mishi-primary) !important;
+}
+
+.bg-mishi-soft {
+    background-color: var(--mishi-soft) !important;
+}
+
+.text-mishi {
+    color: var(--mishi-primary) !important;
+}
+
+.btn-mishi {
+    background-color: var(--mishi-secondary);
+    border-color: var(--mishi-secondary);
+    color: #fff;
+}
+
+.btn-mishi:hover {
+    background-color: #9e4b2b;
+    border-color: #9e4b2b;
+    color: #fff;
+}
+
+.hero-card {
+    background: linear-gradient(135deg, #5c3d2e 0%, #b85c38 100%);
+}
+
+.cat-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(92, 61, 46, 0.14) !important;
+}
+
+.cat-thumb-wrap {
+    width: 64px;
+    height: 64px;
+    overflow: hidden;
+}
+
+.cat-preview-wrap {
+    width: 140px;
+    height: 140px;
+    overflow: hidden;
+}
+
+.hero-cover-img {
+    max-height: 290px;
+    width: auto;
+    object-fit: contain;
+}
+
+.institution-logo {
+    max-height: 46px;
+    max-width: 240px;
+    width: auto;
+    object-fit: contain;
+}
